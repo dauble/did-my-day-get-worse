@@ -1,6 +1,6 @@
 # Pin-out and wiring
 
-Target board: [ELEGOO ESP-WROOM-32 development board](https://www.amazon.com/dp/B0D8T53CQ5?tag=dauble-20)
+Target board: [ELEGOO ESP-WROOM-32 development board](https://www.amazon.com/dp/B0D8T53CQ5?tag=dauble00-20)
 (ESP32-WROOM-32 module, USB-C, CP2102 USB-to-serial, 2.4 GHz WiFi). PlatformIO board: `esp32dev`.
 
 _As an Amazon Associate I earn from qualifying purchases._
