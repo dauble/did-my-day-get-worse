@@ -23,7 +23,7 @@ the services. Red is also shown whenever `RED_THRESHOLD` or more services are in
 
 ## Hardware
 
-- ESP32 dev board, e.g. the [ELEGOO ESP-WROOM-32 3-pack](https://www.amazon.com/dp/B0D8T53CQ5?tag=dauble-20) (any `esp32dev`-compatible board works)
+- ESP32 dev board, e.g. the [ELEGOO ESP-WROOM-32 3-pack](https://www.amazon.com/dp/B0D8T53CQ5?tag=dauble00-20) (any `esp32dev`-compatible board works)
 - WS2812B / NeoPixel LED strip (5 V)
 - 5 V power supply (for long strips, power the strip directly and share ground with the ESP32)
 
